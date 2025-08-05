@@ -1,1 +1,1 @@
-console.log("Prtik159671")
+console.log("Prtik159671");
